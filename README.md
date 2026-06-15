@@ -1,4 +1,4 @@
-## Hi there 👋
+# About me 👋
 
 <!--
 **jflamarche/jflamarche** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
